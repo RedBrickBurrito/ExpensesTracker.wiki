@@ -1,5 +1,6 @@
-Welcome to the Expenses Tracker wiki!
+# Index
 
-- [[Requirements]]
-- [[Design]]
-- [[Technologies]]
+
+> ### [[Requirements]]
+> ### [[Design]]
+> ### [[Technologies]]

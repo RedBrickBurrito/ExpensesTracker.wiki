@@ -18,7 +18,7 @@
 #### Acceptance Criteria
 * Given that I want to logoff to the main page, when I click the logoff button, then I will be redirected to the login page.
 #### Wireframe
-[Logoff Screen](https://drive.google.com/file/d/1CNjN2PqKJQat8Bz_DILhUp_6lcdegQaw/view?usp=sharing)
+[Logoff Screen](https://drive.google.com/file/d/12cG-x3ckHKiovzrcEzVSubCumDutcVvE/view?usp=sharing)
 
 # Create a monthly expense budget 
 
@@ -28,7 +28,7 @@
 * Given that I want to know if my monthly income is enough to cover my expenses, when I enter my income in the expense budget, then I will see if my income covers the total expenses.
 * Given that I want to change the amount of a expense category, when I enter a new amount, then I will see a new total in expenses.
 #### Wireframe
-[Monthly Expense Budget Screen](https://drive.google.com/file/d/13e5WofCIMNq2EgD7qF5yuBKFaiLH0NNp/view?usp=sharing)
+[Monthly Expense Budget Screen](https://drive.google.com/file/d/18UJ_BM6_xpwIo31W7gx7ge-AtT-ppy2j/view?usp=sharing)
 
 # Create an monthly expense tracker 
 
@@ -38,7 +38,9 @@
 * Given that I want to change the amount, description, date or payment method, when I enter a new value, then I will see the row with the new edited values in the table.
 * Given that I want to delete a row, when I click a delete icon, the row will be deleted.
 #### Wireframe
-[Monthly Expense Tracker Screen](https://drive.google.com/file/d/1CNjN2PqKJQat8Bz_DILhUp_6lcdegQaw/view?usp=sharing)
+[Monthly Expense Tracker Screen](https://drive.google.com/file/d/12cG-x3ckHKiovzrcEzVSubCumDutcVvE/view?usp=sharing)
+[Create Expense Screen](https://drive.google.com/file/d/1rYD_NrV5o7N3WS-tgvV9rcXm3NNe22xu/view?usp=sharing)
+
 
 # Download the monthly expense tracker
 
@@ -46,7 +48,7 @@
 #### Acceptance Criteria
 * Given that I want a file of my monthly device tracker, when I click the download button, then I will have a PDF file on my device or computer.
 #### Wireframe
-[Monthly Expense Tracker Screen](https://drive.google.com/file/d/1CNjN2PqKJQat8Bz_DILhUp_6lcdegQaw/view?usp=sharing)
+[Monthly Expense Tracker Screen](https://drive.google.com/file/d/12cG-x3ckHKiovzrcEzVSubCumDutcVvE/view?usp=sharing)
 
 
 # Send the monthly expense tracker to an email
@@ -55,7 +57,7 @@
 #### Acceptance Criteria
 * Given that I want to send my monthly device tracker an email, when I click the "send to email" button, then I will receive a PDF file on my email inbox
 #### Wireframe
-[Monthly Expense Tracker Screen](https://drive.google.com/file/d/1CNjN2PqKJQat8Bz_DILhUp_6lcdegQaw/view?usp=sharing)
+[Monthly Expense Tracker Screen](https://drive.google.com/file/d/12cG-x3ckHKiovzrcEzVSubCumDutcVvE/view?usp=sharing)
 
 
 

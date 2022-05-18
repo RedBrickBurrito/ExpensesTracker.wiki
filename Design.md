@@ -24,6 +24,7 @@
 
 # Create an monthly expense tracker 
 
+![CreateExpenseSequenceDiagram drawio (1)](https://user-images.githubusercontent.com/48485825/169147391-338d2ba5-f67c-4f44-adf2-19d5056fae76.png)
 
 
 # Download the monthly expense tracker

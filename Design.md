@@ -2,7 +2,7 @@
 Model: Laravel\
 View: Vue.js\
 Controller: Laravel\
-DB: PosgresSQL\
+DB: PosgresSQL
 
 
 # Login

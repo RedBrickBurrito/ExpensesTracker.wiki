@@ -29,10 +29,12 @@
 
 # Download the monthly expense tracker
 
+![DownloadPDFSequenceDiagram drawio (1)](https://user-images.githubusercontent.com/48485825/169148800-155c75b4-a18b-4e04-837c-a780d9a07328.png)
 
 
 # Send the monthly expense tracker to an email
 
+![EmailPDFSequenceDiagram drawio (1)](https://user-images.githubusercontent.com/48485825/169151007-de6a767f-dbe2-40a9-8826-f167d6d2eb3f.png)
 
 
 

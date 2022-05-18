@@ -1,8 +1,8 @@
 # Overview
-Model: Laravel**Enter**
-View: Vue.js
-Controller: Laravel
-DB: PosgresSQL
+Model: Laravel\
+View: Vue.js\
+Controller: Laravel\
+DB: PosgresSQL\
 
 
 # Login

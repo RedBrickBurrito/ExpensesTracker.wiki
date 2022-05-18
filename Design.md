@@ -19,6 +19,7 @@
 
 # Create a monthly expense budget 
 
+![MonthlyExpenseSequenceDiagram drawio (1)](https://user-images.githubusercontent.com/48485825/169112316-d9d6b80a-fbaa-4125-a5f5-e12e2fc19344.png)
 
 
 # Create an monthly expense tracker 

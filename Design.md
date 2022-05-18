@@ -2,7 +2,9 @@
 Model: Laravel\
 View: Vue.js\
 Controller: Laravel\
-DB: PosgresSQL
+DB: PosgresSQL\
+### Reason
+Laravel was chosen because it already contained an API which function was to send e-mails via SMTP
 
 
 # Login
